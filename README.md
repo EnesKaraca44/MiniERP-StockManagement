@@ -54,8 +54,7 @@ Tasarım Desenleri:
 
 Repository Pattern (Dal Uygulaması): Veri erişim mantığı DataAccess katmanında izole edildi.
 
-📸 Ekran Görüntüleri
-(Ana Form, Ürün Ekleme ekranı ve Excel Dışa Aktarma işlemine ait ekran görüntülerinizi buraya yükleyebilirsiniz)
+
 
 ⚙️ Kurulum & Ayarlar
 Depoyu klonlayın:
@@ -83,6 +82,6 @@ ConnectionString değişkenini, kendi yerel SQL Server örneğinizle eşleşecek
 Başlat'a tıklayın.
 
 👨‍💻 Yazar
-[Adınız Soyadınız] - Yazılım Geliştirici
+Muhammed Enes KARACA - Yazılım Geliştirici
 
 Bu proje, C#, SQL ve Yazılım Mimarisi prensiplerinde uzmanlaşmak amacıyla eğitim amaçlı geliştirilmiştir.
